@@ -8,7 +8,7 @@
 
 ## Features
 - Free and open source (MIT licence), MQL4 source included
-- Non-repainting: signals are calculated on closed candles and do not move once drawn.
+- Non-repainting with a delay: a swing is confirmed only after PeriodN more candles close (5, 13 and 34 by default), and it does not move after that.
 - Works on any symbol and timeframe in MetaTrader 4 (build 600 or later)
 
 ## Inputs
